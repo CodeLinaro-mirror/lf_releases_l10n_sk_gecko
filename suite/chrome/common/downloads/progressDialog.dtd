@@ -36,7 +36,7 @@
    -
    - ***** END LICENSE BLOCK ***** -->
 
-<!ENTITY progress.title                  "Prebieha preberenia súboru…">
+<!ENTITY progress.title                  "Prebieha preberanie súboru…">
 <!ENTITY closeWindow.key                 "w">
 <!ENTITY cmd.pause.tooltip               "Pozastaviť">
 <!ENTITY cmd.resume.tooltip              "Pokračovať">
