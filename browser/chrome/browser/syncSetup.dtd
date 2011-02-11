@@ -70,7 +70,7 @@
 <!ENTITY setup.signInPage.title.label "Prihlásenie">
 <!ENTITY existingSyncKey.description "Kópiu svojho Synchronizačného kľúča môžete získať v nastaveniach služby &syncBrand.shortName.label; vo vašom inom zariadení zvolením položky  &#x0022;Môj Synchronizačný kľúč&#x0022; v sekcii &#x0022;Správa účtu&#x0022;.">
 <!ENTITY verifying.label              "Overuje sa…">
-<!ENTITY resetPassword.label          "Vynulovať heslo">
+<!ENTITY resetPassword.label          "Nové heslo">
 
 <!ENTITY resetSyncKey.label           "Stratil som moje ďalšie zariadenie.">
 
